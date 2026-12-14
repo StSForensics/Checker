@@ -1,0 +1,7 @@
+{
+ "scope": "demo-agent",
+ "first_seq": 1,
+ "last_seq": 11,
+ "count": 11,
+ "root_digest": "0651d49590f3bdca332e48912f1a4195b64d89401d034b915c5902f91fbabda4"
+}
