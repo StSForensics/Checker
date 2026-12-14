@@ -5,7 +5,7 @@ Reads a JSONL log (one record per line) and, optionally, a checkpoint file.
 Standard library only. No network. Never changes the files it reads.
 JSON goes to stdout, a short summary to stderr.
 Exit codes: 0 NO GAP FOUND, 1 GAP FOUND, 2 HOLD, 3 the files could not be read.
-Licence: Apache-2.0 (to be confirmed at upload)"""
+Licence: Apache-2.0 (see LICENSE at the top of the repository)"""
 import argparse, hashlib, json, sys
 from datetime import datetime
 

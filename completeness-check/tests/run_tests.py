@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Rebuilds every fixture, runs the checker on it, compares the verdict.
-Run: python3 tests/run_tests.py     Licence: Apache-2.0 (to be confirmed at upload)"""
+Run: python3 tests/run_tests.py     Licence: Apache-2.0 (see LICENSE at the top of the repository)"""
 import copy, hashlib, json, pathlib, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent

@@ -55,7 +55,7 @@ Public pages read on 9 December 2026; no code was copied. [AgentTrace](https://p
 
 ## Related
 
-- O4M Record Tests: [link to be confirmed at upload: https://github.com/StSForensics/o4m-record-tests]. Those are draft test vectors with a verifier for two named tests. This is a general checker for JSONL logs and is not a conformance test for them. Their verdict words differ.
+- O4M Record Tests: [StSForensics/o4m-record-tests](https://github.com/StSForensics/o4m-record-tests). Those are draft test vectors with a verifier for two named tests. This is a general checker for JSONL logs and is not a conformance test for them. Their verdict words differ.
 
 ## Licence
 
